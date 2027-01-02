@@ -1,6 +1,6 @@
 cask "census-advanced" do
-  version "0.10.0"
-  sha256 "3e8dc229fb4d529669df0fcf909ae44a11ff6cf149aa44583ce4e7244f2ad057"
+  version "0.11.0"
+  sha256 "ab04fb921509ac31e745082416d213d4b2d7d4ca2630ba2d283a7d209a66c467"
 
   url "https://elsolabs.com/census/downloads/Census%20-%20Advanced-#{version}.dmg"
   name "Census - Advanced"
